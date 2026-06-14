@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="440" viewBox="0 0 860 440">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="190" y="34" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2933">Churn Rate by Order Recency</text>
+<text x="178" y="99.2" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#334155">181-365</text>
+<rect x="190" y="70" width="630.0" height="43" rx="3" fill="#6b5b95"/>
+<text x="828.0" y="99.2" font-family="Arial, sans-serif" font-size="13" fill="#111827">76.08</text>
+<text x="178" y="154.2" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#334155">365+</text>
+<rect x="190" y="125" width="600.0" height="43" rx="3" fill="#6b5b95"/>
+<text x="798.0" y="154.2" font-family="Arial, sans-serif" font-size="13" fill="#111827">72.46</text>
+<text x="178" y="209.2" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#334155">91-180</text>
+<rect x="190" y="180" width="552.9" height="43" rx="3" fill="#6b5b95"/>
+<text x="750.9" y="209.2" font-family="Arial, sans-serif" font-size="13" fill="#111827">66.77</text>
+<text x="178" y="264.2" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#334155">61-90</text>
+<rect x="190" y="235" width="350.6" height="43" rx="3" fill="#6b5b95"/>
+<text x="548.6" y="264.2" font-family="Arial, sans-serif" font-size="13" fill="#111827">42.34</text>
+<text x="178" y="319.2" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#334155">31-60</text>
+<rect x="190" y="290" width="255.1" height="43" rx="3" fill="#6b5b95"/>
+<text x="453.1" y="319.2" font-family="Arial, sans-serif" font-size="13" fill="#111827">30.81</text>
+<text x="178" y="374.2" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#334155">0-30</text>
+<rect x="190" y="345" width="106.4" height="43" rx="3" fill="#6b5b95"/>
+<text x="304.4" y="374.2" font-family="Arial, sans-serif" font-size="13" fill="#111827">12.85</text>
+</svg>

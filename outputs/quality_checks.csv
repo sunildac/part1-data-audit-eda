@@ -1,0 +1,17 @@
+area,issue,count,recommendation
+customers,missing customer_id,0,Reject rows without a stable customer identifier.
+customers,missing region,0,Backfill from shipping address or mark as Unknown before segment reporting.
+customers,invalid age outside 13-100,0,Treat as missing and fix source validation.
+orders,non-positive order value,0,Exclude from monetary features; inspect refunds and cancellation records.
+orders,extreme order value over 1000,2083,Winsorize or investigate B2B/test transactions.
+orders,order date after snapshot,1872,Do not use these rows for modeling features.
+orders,unknown customer references,0,Repair joins or quarantine orphaned orders.
+orders,duplicate-like order records,24,Deduplicate before calculating frequency and monetary value.
+support_tickets,sentiment score outside -1 to 1,0,Set invalid sentiment to missing and correct support extract validation.
+support_tickets,ticket date after snapshot,0,Exclude future support data from training features.
+support_tickets,unknown customer references,0,Quarantine tickets until identity stitching is corrected.
+web_events,events after snapshot,0,Exclude from model features.
+web_events,unknown customer references,0,Fix event identity mapping before customer-level aggregation.
+campaigns,separate campaigns.csv not supplied,0,Campaign engagement is read from web_events_snapshot.csv when available.
+labels,missing churn label,0,Exclude unlabeled rows from supervised model training.
+labels,labels without customer record,0,Align label extract with customer master.

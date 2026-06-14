@@ -1,0 +1,8 @@
+dataset,rows,columns,missing_cells,duplicate_rows
+customers,2400,9,1787,0
+orders,10009,10,80,0
+support_tickets,1921,8,0,0
+web_events,2400,10,0,0
+campaigns,0,0,0,0
+labels,2400,4,0,0
+intervention_history,2400,5,0,0

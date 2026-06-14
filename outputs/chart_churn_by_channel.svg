@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="440" viewBox="0 0 860 440">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="190" y="34" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2933">Churn Rate by Acquisition Channel</text>
+<text x="178" y="99.2" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#334155">Google Search</text>
+<rect x="190" y="70" width="630.0" height="43" rx="3" fill="#7c5c3b"/>
+<text x="828.0" y="99.2" font-family="Arial, sans-serif" font-size="13" fill="#111827">50.43</text>
+<text x="178" y="154.2" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#334155">Instagram</text>
+<rect x="190" y="125" width="623.4" height="43" rx="3" fill="#7c5c3b"/>
+<text x="821.4" y="154.2" font-family="Arial, sans-serif" font-size="13" fill="#111827">49.90</text>
+<text x="178" y="209.2" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#334155">Marketplace</text>
+<rect x="190" y="180" width="613.6" height="43" rx="3" fill="#7c5c3b"/>
+<text x="811.6" y="209.2" font-family="Arial, sans-serif" font-size="13" fill="#111827">49.12</text>
+<text x="178" y="264.2" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#334155">Influencer</text>
+<rect x="190" y="235" width="594.9" height="43" rx="3" fill="#7c5c3b"/>
+<text x="792.9" y="264.2" font-family="Arial, sans-serif" font-size="13" fill="#111827">47.62</text>
+<text x="178" y="319.2" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#334155">Referral</text>
+<rect x="190" y="290" width="526.8" height="43" rx="3" fill="#7c5c3b"/>
+<text x="724.8" y="319.2" font-family="Arial, sans-serif" font-size="13" fill="#111827">42.17</text>
+<text x="178" y="374.2" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#334155">Organic</text>
+<rect x="190" y="345" width="497.5" height="43" rx="3" fill="#7c5c3b"/>
+<text x="695.5" y="374.2" font-family="Arial, sans-serif" font-size="13" fill="#111827">39.82</text>
+</svg>

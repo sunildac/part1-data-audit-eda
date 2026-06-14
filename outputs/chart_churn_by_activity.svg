@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="440" viewBox="0 0 860 440">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="190" y="34" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2933">Churn Rate by Days Since Last Event</text>
+<text x="178" y="136.6" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#334155">31-60</text>
+<rect x="190" y="70" width="630.0" height="98" rx="3" fill="#4f6f52"/>
+<text x="828.0" y="136.6" font-family="Arial, sans-serif" font-size="13" fill="#111827">88.36</text>
+<text x="178" y="246.6" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#334155">15-30</text>
+<rect x="190" y="180" width="422.7" height="98" rx="3" fill="#4f6f52"/>
+<text x="620.7" y="246.6" font-family="Arial, sans-serif" font-size="13" fill="#111827">59.28</text>
+<text x="178" y="356.6" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#334155">0-14</text>
+<rect x="190" y="290" width="168.9" height="98" rx="3" fill="#4f6f52"/>
+<text x="366.9" y="356.6" font-family="Arial, sans-serif" font-size="13" fill="#111827">23.69</text>
+</svg>

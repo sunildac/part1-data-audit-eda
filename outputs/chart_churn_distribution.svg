@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="440" viewBox="0 0 860 440">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="190" y="34" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2933">Churn Distribution</text>
+<text x="178" y="174.7" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#334155">retained</text>
+<rect x="190" y="70" width="630.0" height="154" rx="3" fill="#2f6f73"/>
+<text x="828.0" y="174.7" font-family="Arial, sans-serif" font-size="13" fill="#111827">53.04</text>
+<text x="178" y="340.7" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#334155">churned</text>
+<rect x="190" y="236" width="557.8" height="154" rx="3" fill="#2f6f73"/>
+<text x="755.8" y="340.7" font-family="Arial, sans-serif" font-size="13" fill="#111827">46.96</text>
+</svg>
